@@ -6,9 +6,22 @@ Arcusis is an Israeli technology company that builds platforms, infrastructure, 
 
 ## Explore our projects
 
-- [Shaar](https://github.com/arcusis/shaar) — A Chromium-based browser for macOS with dedicated workspaces, localhost tools, and built-in MCP support.
-- [Zerem](https://github.com/arcusis/Zerm) — A macOS app for dictating text, transcribing audio and video, and identifying speakers.
-- [Terraform Provider for Coolify](https://github.com/arcusis/terraform-provider-coolify) — A Terraform provider for managing projects, servers, and applications on a self-hosted Coolify instance.
+<table>
+  <tr>
+    <td align="center" width="16%"><a href="https://github.com/arcusis/shaar"><img src="./shaar.png" width="96" alt="Shaar"></a></td>
+    <td width="84%">
+      <h3><a href="https://github.com/arcusis/shaar">Shaar ↗</a></h3>
+      <p>A Chromium-based browser for macOS with dedicated workspaces, localhost tools, and built-in MCP support.</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/arcusis/Zerm"><img src="./zerem.png" width="96" alt="Zerem"></a></td>
+    <td>
+      <h3><a href="https://github.com/arcusis/Zerm">Zerem ↗</a></h3>
+      <p>A macOS app for dictating text, transcribing audio and video, and identifying speakers.</p>
+    </td>
+  </tr>
+</table>
 
 [Visit arcusis.com](https://arcusis.com)
 
