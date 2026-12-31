@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110" role="img" aria-label="Visit arcusis.com">
+<defs>
+<linearGradient id="sky"><stop stop-color="#0c171f"/><stop offset=".7" stop-color="#254139"/><stop offset="1" stop-color="#112525"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#dff39e"/><stop offset="1" stop-color="#94da8b" stop-opacity="0"/></radialGradient>
+<clipPath id="frame"><rect width="900" height="110" rx="17"/></clipPath>
+<style>@media(prefers-reduced-motion:no-preference){#stars{animation:pulse 5s ease-in-out infinite alternate}@keyframes pulse{to{opacity:.35}}}</style>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="900" height="110" fill="url(#sky)"/>
+<ellipse cx="607" cy="93" rx="203" ry="75" fill="url(#light)" opacity=".6"/>
+<path d="M300 111L430 79 467 87 540 68 590 76 672 54 727 70 809 49 900 70V111" fill="#35554b"/>
+<path d="M328 111Q442 76 555 84T764 77L900 60V111" fill="#162e2e"/>
+<path d="M479 111Q553 74 673 89T900 67V111" fill="#0b191d"/>
+<path d="M543 110Q570 101 620 94T600 84Q676 90 619 97T584 110" fill="#e6ee9b"/>
+<path d="M582 84V68H621V84M581 66A20 20 0 0 1 621 66" fill="#c5d7a0"/>
+<path d="M598 46Q587 56 591 66H598Q595 55 605 46M582 70H607V84H582" fill="#233731"/>
+<path d="M711 83Q718 2 725 83M724 86Q731 26 738 86M454 99Q461 34 468 96M474 97Q479 54 484 96" fill="#0b191d"/>
+<path d="M655 14a11 11 0 1 0 12 14q-14 6-12-14" fill="#fff9cb"/>
+<g id="stars" fill="#fff9cb"><circle cx="414" cy="43" r="1.6"/><circle cx="511" cy="29" r="1.4"/><circle cx="682" cy="44" r="1"/><circle cx="769" cy="16" r="1.3"/><circle cx="573" cy="17" r="1"/><path d="M546 36l1 5 5 1-5 1-1 5-1-5-5-1 5-1Z"/></g>
+<text x="36" y="68" font-family="Arial,sans-serif" font-size="37" font-weight="bold" fill="#f5faf6">Visit <tspan fill="#b6f594">arcusis.com</tspan></text>
+<circle cx="836" cy="55" r="30" fill="#b6f594"/><path d="M825 66l22-22m-19 0h19v19" fill="none" stroke="#112526" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>

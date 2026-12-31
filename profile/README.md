@@ -23,6 +23,6 @@ Arcusis is an Israeli technology company that builds platforms, infrastructure, 
   </tr>
 </table>
 
-[Visit arcusis.com](https://arcusis.com)
+[![Visit arcusis.com](./site.svg)](https://arcusis.com)
 
-<img src="./activity.svg" width="100%" alt="Arcusis GitHub activity as of 31 December 2026. Across 38 public and private repositories, 20,483 default-branch commits, 9,466 merged pull requests and 521 releases. In 2026, 19,030 commits across 327 days.">
+<img src="./activity.svg" width="100%" alt="Arcusis GitHub activity as of 31 December 2026. Across 38 public and private repositories, 20,483 default-branch commits, 9,466 merged pull requests and 521 releases. In 2026, 19,030 commits across 327 days and 9,418 merged pull requests.">
