@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 808" width="900" height="808" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1206" width="900" height="1206" role="img" aria-labelledby="title desc">
 <title id="title">Arcusis · GitHub activity</title>
-<desc id="desc">31 December 2026, 14:30 UTC. 38 public and private repositories, 20,483 default-branch commits, 9,466 merged pull requests, 521 releases. In 2026, 19,030 commits on 327 days. December was the busiest month with 5,071 commits.</desc>
+<desc id="desc">31 December 2026, 14:30 UTC. 38 public and private repositories, 20,483 default-branch commits, 9,466 merged pull requests, 521 releases. In 2026, 19,030 commits on 327 days. December was the busiest month with 5,071 commits. In 2026, 9,418 pull requests merged.</desc>
 <defs><linearGradient id="sky" x2="1" y2="0"><stop stop-color="#152a2b"/><stop offset="1" stop-color="#0c171f"/></linearGradient><linearGradient id="bars" x2="0" y2="1"><stop stop-color="#9ae675"/><stop offset="1" stop-color="#419665"/></linearGradient></defs>
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
@@ -12,9 +12,9 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fo
 .orbit{transform-origin:600px 721px;animation:turn 32s linear infinite}
 @keyframes turn{to{transform:rotate(360deg)}}}
 </style>
-<rect width="900" height="808" rx="18" fill="#0c171f"/>
+<rect width="900" height="1206" rx="18" fill="#0c171f"/>
 <path fill="url(#sky)" d="M0 18Q0 0 18 0H882Q900 0 900 18V172H0Z"/>
-<text x="34" y="46" font-size="25" fill="#f3f8f5" font-weight="700" text-anchor="start">GitHub activity</text>
+<text x="34" y="46" font-size="25" fill="#f3f8f5" font-weight="700" text-anchor="start">GitHub activity · All time</text>
 <text x="866" y="44" font-size="15" fill="#adc1bf" font-weight="500" text-anchor="end">31 Dec 2026  ·  14:30 UTC</text>
 <text x="34" y="70" font-size="15" fill="#adc1bf" font-weight="400" text-anchor="start">Arcusis  /  Public and private repositories</text>
 <text x="34" y="125" font-size="36" fill="#a3ee7c" font-weight="700" text-anchor="start">20,483</text>
@@ -102,7 +102,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fo
 <g class="week" style="animation-delay:3680ms"><rect x="763" y="250" width="13" height="13" rx="2.5" fill="#54aa59"/><rect x="763" y="265" width="13" height="13" rx="2.5" fill="#85d766"/><rect x="763" y="280" width="13" height="13" rx="2.5" fill="#85d766"/><rect x="763" y="295" width="13" height="13" rx="2.5" fill="#85d766"/><rect x="763" y="310" width="13" height="13" rx="2.5" fill="#54aa59"/><rect x="763" y="325" width="13" height="13" rx="2.5" fill="#54aa59"/><rect x="763" y="340" width="13" height="13" rx="2.5" fill="#54aa59"/></g>
 <g class="week" style="animation-delay:3760ms"><rect x="778" y="250" width="13" height="13" rx="2.5" fill="#54aa59"/><rect x="778" y="265" width="13" height="13" rx="2.5" fill="#54aa59"/><rect x="778" y="280" width="13" height="13" rx="2.5" fill="#27644d"/><rect x="778" y="295" width="13" height="13" rx="2.5" fill="#368453"/><rect x="778" y="310" width="13" height="13" rx="2.5" fill="#27644d"/><rect x="778" y="325" width="13" height="13" rx="2.5" fill="#368453"/><rect x="778" y="340" width="13" height="13" rx="2.5" fill="#27644d"/></g>
 <g class="week" style="animation-delay:3840ms"><rect x="793" y="250" width="13" height="13" rx="2.5" fill="#27644d"/><rect x="793" y="265" width="13" height="13" rx="2.5" fill="#368453"/><rect x="793" y="280" width="13" height="13" rx="2.5" fill="#368453"/><rect x="793" y="295" width="13" height="13" rx="2.5" fill="#368453"/><rect x="793" y="310" width="13" height="13" rx="2.5" fill="#368453"/><rect x="793" y="325" width="13" height="13" rx="2.5" fill="#368453"/><rect x="793" y="340" width="13" height="13" rx="2.5" fill="#27644d"/></g>
-<g class="week" style="animation-delay:3920ms"><rect x="808" y="250" width="13" height="13" rx="2.5" fill="#54aa59"/><rect x="808" y="265" width="13" height="13" rx="2.5" fill="#54aa59"/><rect x="808" y="280" width="13" height="13" rx="2.5" fill="#368453"/><rect x="808" y="295" width="13" height="13" rx="2.5" fill="#368453"/><rect x="808" y="310" width="13" height="13" rx="2.5" fill="#368453"/><rect x="808" y="325" width="13" height="13" rx="2.5" fill="#27644d"/><rect x="808" y="340" width="13" height="13" rx="2.5" fill="#54aa59"/></g>
+<g class="week" style="animation-delay:3920ms"><rect x="1206" y="250" width="13" height="13" rx="2.5" fill="#54aa59"/><rect x="1206" y="265" width="13" height="13" rx="2.5" fill="#54aa59"/><rect x="1206" y="280" width="13" height="13" rx="2.5" fill="#368453"/><rect x="1206" y="295" width="13" height="13" rx="2.5" fill="#368453"/><rect x="1206" y="310" width="13" height="13" rx="2.5" fill="#368453"/><rect x="1206" y="325" width="13" height="13" rx="2.5" fill="#27644d"/><rect x="1206" y="340" width="13" height="13" rx="2.5" fill="#54aa59"/></g>
 <g class="week" style="animation-delay:4000ms"><rect x="823" y="250" width="13" height="13" rx="2.5" fill="#368453"/><rect x="823" y="265" width="13" height="13" rx="2.5" fill="#368453"/><rect x="823" y="280" width="13" height="13" rx="2.5" fill="#27644d"/><rect x="823" y="295" width="13" height="13" rx="2.5" fill="#27644d"/><rect x="823" y="310" width="13" height="13" rx="2.5" fill="#368453"/><rect x="823" y="325" width="13" height="13" rx="2.5" fill="#368453"/><rect x="823" y="340" width="13" height="13" rx="2.5" fill="#27644d"/></g>
 <g class="week" style="animation-delay:4080ms"><rect x="838" y="250" width="13" height="13" rx="2.5" fill="#20493f"/><rect x="838" y="265" width="13" height="13" rx="2.5" fill="#54aa59"/><rect x="838" y="280" width="13" height="13" rx="2.5" fill="#54aa59"/><rect x="838" y="295" width="13" height="13" rx="2.5" fill="#54aa59"/><rect x="838" y="310" width="13" height="13" rx="2.5" fill="#85d766"/><rect x="838" y="325" width="13" height="13" rx="2.5" fill="#85d766"/><rect x="838" y="340" width="13" height="13" rx="2.5" fill="#85d766"/></g>
 <g class="week" style="animation-delay:4160ms"><rect x="853" y="250" width="13" height="13" rx="2.5" fill="#85d766"/><rect x="853" y="265" width="13" height="13" rx="2.5" fill="#c8fa86"/><rect x="853" y="280" width="13" height="13" rx="2.5" fill="#c8fa86"/><rect x="853" y="295" width="13" height="13" rx="2.5" fill="#85d766"/></g>
@@ -174,4 +174,59 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fo
 <text x="707" y="721" font-size="26" fill="#a3ee7c" font-weight="700" text-anchor="start">17:00 UTC</text>
 <text x="707" y="747" font-size="15" fill="#f3f8f5" font-weight="400" text-anchor="start">1,406 commits</text>
 <text x="707" y="770" font-size="13" fill="#adc1bf" font-weight="400" text-anchor="start">2026  ·  By hour</text>
+<path d="M34 813L866 813" stroke="#2b3e45"/>
+<text x="34" y="850" font-size="20" fill="#f3f8f5" font-weight="650" text-anchor="start">Pull requests merged by month</text>
+<text x="866" y="850" font-size="17" fill="#a3ee7c" font-weight="600" text-anchor="end">9,418 in 2026</text>
+<path d="M66 976L66,976 135.8,975.8026905829596 205.6,976 275.4,974.9147982062781 345.2,969.390134529148 415,969.6614349775784 484.79999999999995,971.6838565022422 554.5999999999999,963.0022421524664 624.4,950.0538116591928 694.1999999999999,930.0515695067264 764,888 833.8,935.1569506726457V976Z" fill="#57c4ab" opacity=".13"/><polyline points="66,976 135.8,975.8026905829596 205.6,976 275.4,974.9147982062781 345.2,969.390134529148 415,969.6614349775784 484.79999999999995,971.6838565022422 554.5999999999999,963.0022421524664 624.4,950.0538116591928 694.1999999999999,930.0515695067264 764,888 833.8,935.1569506726457" fill="none" stroke="#57c4ab" stroke-width="3"/><circle cx="66" cy="976" r="5" fill="#94e878"/><text x="66" y="962" font-size="14" fill="#f3f8f5" font-weight="550" text-anchor="middle">0</text>
+<text x="66" y="1003" font-size="14" fill="#adc1bf" font-weight="400" text-anchor="middle">Jan</text>
+<circle cx="135.8" cy="975.8026905829596" r="5" fill="#94e878"/><text x="135.8" y="961.8026905829596" font-size="14" fill="#f3f8f5" font-weight="550" text-anchor="middle">8</text>
+<text x="135.8" y="1003" font-size="14" fill="#adc1bf" font-weight="400" text-anchor="middle">Feb</text>
+<circle cx="205.6" cy="976" r="5" fill="#94e878"/><text x="205.6" y="962" font-size="14" fill="#f3f8f5" font-weight="550" text-anchor="middle">0</text>
+<text x="205.6" y="1003" font-size="14" fill="#adc1bf" font-weight="400" text-anchor="middle">Mar</text>
+<circle cx="275.4" cy="974.9147982062781" r="5" fill="#94e878"/><text x="275.4" y="960.9147982062781" font-size="14" fill="#f3f8f5" font-weight="550" text-anchor="middle">44</text>
+<text x="275.4" y="1003" font-size="14" fill="#adc1bf" font-weight="400" text-anchor="middle">Apr</text>
+<circle cx="345.2" cy="969.390134529148" r="5" fill="#94e878"/><text x="345.2" y="955.390134529148" font-size="14" fill="#f3f8f5" font-weight="550" text-anchor="middle">268</text>
+<text x="345.2" y="1003" font-size="14" fill="#adc1bf" font-weight="400" text-anchor="middle">May</text>
+<circle cx="415" cy="969.6614349775784" r="5" fill="#94e878"/><text x="415" y="955.6614349775784" font-size="14" fill="#f3f8f5" font-weight="550" text-anchor="middle">257</text>
+<text x="415" y="1003" font-size="14" fill="#adc1bf" font-weight="400" text-anchor="middle">Jun</text>
+<circle cx="484.79999999999995" cy="971.6838565022422" r="5" fill="#94e878"/><text x="484.79999999999995" y="957.6838565022422" font-size="14" fill="#f3f8f5" font-weight="550" text-anchor="middle">175</text>
+<text x="484.79999999999995" y="1003" font-size="14" fill="#adc1bf" font-weight="400" text-anchor="middle">Jul</text>
+<circle cx="554.5999999999999" cy="963.0022421524664" r="5" fill="#94e878"/><text x="554.5999999999999" y="949.0022421524664" font-size="14" fill="#f3f8f5" font-weight="550" text-anchor="middle">527</text>
+<text x="554.5999999999999" y="1003" font-size="14" fill="#adc1bf" font-weight="400" text-anchor="middle">Aug</text>
+<circle cx="624.4" cy="950.0538116591928" r="5" fill="#94e878"/><text x="624.4" y="936.0538116591928" font-size="14" fill="#f3f8f5" font-weight="550" text-anchor="middle">1,052</text>
+<text x="624.4" y="1003" font-size="14" fill="#adc1bf" font-weight="400" text-anchor="middle">Sep</text>
+<circle cx="694.1999999999999" cy="930.0515695067264" r="5" fill="#94e878"/><text x="694.1999999999999" y="916.0515695067264" font-size="14" fill="#f3f8f5" font-weight="550" text-anchor="middle">1,863</text>
+<text x="694.1999999999999" y="1003" font-size="14" fill="#adc1bf" font-weight="400" text-anchor="middle">Oct</text>
+<circle cx="764" cy="888" r="5" fill="#94e878"/><text x="764" y="874" font-size="14" fill="#f3f8f5" font-weight="550" text-anchor="middle">3,568</text>
+<text x="764" y="1003" font-size="14" fill="#adc1bf" font-weight="400" text-anchor="middle">Nov</text>
+<circle cx="833.8" cy="935.1569506726457" r="5" fill="#94e878"/><text x="833.8" y="921.1569506726457" font-size="14" fill="#f3f8f5" font-weight="550" text-anchor="middle">1,656</text>
+<text x="833.8" y="1003" font-size="14" fill="#adc1bf" font-weight="400" text-anchor="middle">Dec</text>
+<path d="M34 1027L866 1027" stroke="#2b3e45"/>
+<text x="34" y="1062" font-size="19" fill="#f3f8f5" font-weight="650" text-anchor="start">Commits by weekday</text>
+<rect x="42" y="1120.6162162162161" width="48" height="33.383783783783784" rx="4" fill="url(#bars)" class="bar"/>
+<text x="66" y="1112.6162162162161" font-size="14" fill="#f3f8f5" font-weight="500" text-anchor="middle">2,123</text>
+<text x="66" y="1177" font-size="14" fill="#adc1bf" font-weight="400" text-anchor="middle">Mon</text>
+<rect x="118" y="1090" width="48" height="64" rx="4" fill="#a3ee7c" class="bar"/>
+<text x="142" y="1082" font-size="14" fill="#f3f8f5" font-weight="500" text-anchor="middle">4,070</text>
+<text x="142" y="1177" font-size="14" fill="#adc1bf" font-weight="400" text-anchor="middle">Tue</text>
+<rect x="194" y="1108.3194103194103" width="48" height="45.680589680589684" rx="4" fill="url(#bars)" class="bar"/>
+<text x="218" y="1100.3194103194103" font-size="14" fill="#f3f8f5" font-weight="500" text-anchor="middle">2,905</text>
+<text x="218" y="1177" font-size="14" fill="#adc1bf" font-weight="400" text-anchor="middle">Wed</text>
+<rect x="270" y="1120.804914004914" width="48" height="33.195085995085996" rx="4" fill="url(#bars)" class="bar"/>
+<text x="294" y="1112.804914004914" font-size="14" fill="#f3f8f5" font-weight="500" text-anchor="middle">2,111</text>
+<text x="294" y="1177" font-size="14" fill="#adc1bf" font-weight="400" text-anchor="middle">Thu</text>
+<rect x="346" y="1116.2289926289927" width="48" height="37.77100737100737" rx="4" fill="url(#bars)" class="bar"/>
+<text x="370" y="1108.2289926289927" font-size="14" fill="#f3f8f5" font-weight="500" text-anchor="middle">2,402</text>
+<text x="370" y="1177" font-size="14" fill="#adc1bf" font-weight="400" text-anchor="middle">Fri</text>
+<rect x="422" y="1102.627027027027" width="48" height="51.372972972972974" rx="4" fill="url(#bars)" class="bar"/>
+<text x="446" y="1094.627027027027" font-size="14" fill="#f3f8f5" font-weight="500" text-anchor="middle">3,267</text>
+<text x="446" y="1177" font-size="14" fill="#adc1bf" font-weight="400" text-anchor="middle">Sat</text>
+<rect x="498" y="1120.1601965601965" width="48" height="33.83980343980344" rx="4" fill="url(#bars)" class="bar"/>
+<text x="522" y="1112.1601965601965" font-size="14" fill="#f3f8f5" font-weight="500" text-anchor="middle">2,152</text>
+<text x="522" y="1177" font-size="14" fill="#adc1bf" font-weight="400" text-anchor="middle">Sun</text>
+<path d="M592 1051L592 1177" stroke="#2b3e45"/>
+<text x="624" y="1062" font-size="18" fill="#f3f8f5" font-weight="650" text-anchor="start">Longest commit streak</text>
+<text x="624" y="1120" font-size="38" fill="#a3ee7c" font-weight="700" text-anchor="start">145 days</text>
+<text x="624" y="1151" font-size="15" fill="#adc1bf" font-weight="400" text-anchor="start">Consecutive days with commits</text>
+<text x="624" y="1174" font-size="14" fill="#adc1bf" font-weight="400" text-anchor="start">2026  ·  UTC</text>
 </svg>
