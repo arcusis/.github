@@ -1,20 +1,15 @@
+![Arcusis](./Arcusis-GitHub-Banner.jpg)
 
-<!-- Welcome Text -->
-<div align="center">
-<h1 style="font-size:40px">ברוכים הבאים <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="40">
-</h1>
+# Arcusis
 
-</div>
-<div>
-<p align="right">
+Arcusis is an Israeli technology company that builds platforms, infrastructure, and AI tools.
 
-בארקוסיס אנחנו הופכים רעיונות למוצרים אמיתיים. אנחנו מפתחים טכנולוגיות חכמות ופשוטות לשימוש שמאפשרות ליזמים, עסקים קטנים ומפתחים לבנות מהר יותר, חכם יותר ומקצועי יותר.
+## Explore our projects
 
-כמנהלי קהילת הגיימינג הגדולה בישראל, יש לנו אחריות והשפעה על דור שלם של יוצרים ושחקנים. אנחנו מאמינים שגיימינג הוא הרבה יותר מבידור — זו פלטפורמה שמחברת אנשים, מפתחת כישרונות ופותחת דלתות לעתיד מקצועי. החזון שלנו הוא להשתמש בכוח הזה כדי לבנות קהילה חזקה ומשמעותית.
+- [Shaar](https://github.com/arcusis/shaar) — A Chromium-based browser for macOS with dedicated workspaces, localhost tools, and built-in MCP support.
+- [Zerem](https://github.com/arcusis/Zerm) — A macOS app for dictating text, transcribing audio and video, and identifying speakers.
+- [Terraform Provider for Coolify](https://github.com/arcusis/terraform-provider-coolify) — A Terraform provider for managing projects, servers, and applications on a self-hosted Coolify instance.
 
-הפלטפורמות והכלים שאנחנו יוצרים נותנים מענה אמיתי לצרכים של קהילות גיימינג, עסקים ומפתחים: בינה מלאכותית, פתרונות קהילה, תשתיות ניהול ואוטומציה — הכול כדי לאפשר למשתמשים שלנו לצמוח, להתמקד בערך, ולייצר אימפקט אמיתי.
+[Visit arcusis.com](https://arcusis.com)
 
-אנחנו מאמינים בחיבור בין טכנולוגיה, יצירתיות וקהילה. בארקוסיס אנחנו עובדים מדי יום כדי להפוך את החזון הזה למציאות — עבור המשתמשים שלנו ועבור הדור הבא של היוצרים והיזמים בישראל ובעולם..
-</p>
-
-</div>
+<img src="./activity.svg" width="100%" alt="Arcusis GitHub activity as of 31 December 2026. Across 38 public and private repositories, 20,483 default-branch commits, 9,466 merged pull requests and 521 releases. In 2026, 19,030 commits across 327 days.">
